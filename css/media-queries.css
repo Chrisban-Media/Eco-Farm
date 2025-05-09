@@ -1,0 +1,36 @@
+@media screen and (max-width: 580px) {
+  header {
+    position: relative;
+  }
+
+  .logo-mobile {
+    display: block;
+  }
+
+  .logo-desktop {
+    display: none;
+  }
+
+  .hamburger-icon {
+    display: block;
+    font-size: 2rem;
+  }
+
+  .header-menu {
+    display: none;
+  }
+
+  .header-menu.active {
+    background-color: blueviolet;
+    display: grid;
+    position: absolute;
+    top: 5rem;
+    right: 1rem;
+    text-align: right;
+    width: 15rem;
+  }
+
+  .header-menu nav {
+    display: grid;
+  }
+}

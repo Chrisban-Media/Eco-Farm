@@ -1,0 +1,72 @@
+@import url(./reset.css);
+
+/* general styles */
+:root {
+  --primary-color: #2f6b30;
+  --accent: #85d12a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  padding: 0.5rem 2rem;
+  border-radius: 0.5rem;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: white;
+}
+
+/* header */
+header {
+  background-color: var(--primary-color);
+  padding: 0 1rem;
+  color: white;
+}
+
+.header-content {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1rem;
+
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-box {
+  width: 100%;
+  max-width: 12rem;
+}
+
+.logo-desktop {
+  display: block;
+}
+
+.logo-mobile {
+  display: none;
+}
+
+.hamburger-icon {
+  display: none;
+}
+
+.header-menu {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  padding: 1rem;
+  /* width: 100%; */
+}
+
+.header-menu nav {
+  display: flex;
+  gap: 2rem;
+}
