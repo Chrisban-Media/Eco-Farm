@@ -1,5 +1,10 @@
 @media screen and (max-width: 580px) {
   header {
+    background-color: transparent;
+    position: absolute;
+  }
+
+  .header-content {
     position: relative;
   }
 
@@ -14,6 +19,7 @@
   .hamburger-icon {
     display: block;
     font-size: 2rem;
+    color: var(--accent);
   }
 
   .header-menu {
@@ -32,5 +38,27 @@
 
   .header-menu nav {
     display: grid;
+  }
+
+  /* === main === */
+  /* hero section */
+  #hero .hero-bg-image {
+    height: 100%;
+    filter: contrast(0.5);
+  }
+
+  #hero .hero-content h1 {
+    font-size: 2rem;
+    font-weight: 500;
+  }
+
+  #hero .hero-content p {
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+
+  .hero-cta-buttons {
+    margin-top: 2rem;
+    gap: 2rem;
   }
 }
