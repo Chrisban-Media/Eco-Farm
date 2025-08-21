@@ -21,8 +21,39 @@ button {
   background-color: var(--accent);
   color: white;
 }
+.btn-primary:hover {
+  cursor: pointer;
+  background: white;
+  color: black;
+}
+
+.btn-secondary {
+  background-color: var(--accent);
+  color: white;
+}
+
+.btn-secondary:hover {
+  cursor: pointer;
+  border: 2px solid var(--accent);
+  background: #daf1bf;
+  color: black;
+}
+.btn-nursary {
+  background-color: #daf1bf;
+  border: 2px solid var(--accent);
+  color: black;
+}
+
+.btn-nursary:hover {
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+}
 
 /* === header === */
+body {
+  font-family: "Inter", sans-serif;
+}
 header {
   background-color: var(--primary-color);
   padding: 0 1rem;
@@ -73,6 +104,19 @@ header {
   display: flex;
   gap: 2rem;
 }
+.header-menu nav a:hover {
+  border-bottom: 2px solid #85d12a;
+  color: #85d12a;
+  display: flex;
+  gap: 2rem;
+}
+
+#header-btn:hover {
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: 500;
+}
 
 /* === main === */
 /* hero section */
@@ -101,7 +145,7 @@ header {
   width: 100%;
   max-width: 1024px;
   margin: 0 auto;
-  padding: 1rem;
+  padding: 0.8rem;
 }
 
 #hero .hero-content h1,
@@ -110,7 +154,7 @@ header {
 }
 
 #hero .hero-content h1 {
-  font-size: 3rem;
+  font-size: 4rem;
   font-weight: 600;
 }
 
@@ -119,8 +163,463 @@ header {
   font-weight: 500;
 }
 
+/* the hero buttons */
 .hero-cta-buttons {
   margin-top: 3rem;
   display: flex;
   gap: 3rem;
+  font-weight: 500;
+}
+
+.hero-join:hover {
+  cursor: pointer;
+  background: #85d12a;
+  color: white;
+}
+
+/* pitch */
+.pitch-content {
+  background: #daf1bf;
+  padding: 5rem 5rem;
+  position: relative;
+  display: flex;
+  gap: 1rem;
+}
+
+.pitch-content h3,
+.pitch-content h1,
+.pitch-content p {
+  max-width: 720px;
+  gap: 1rem;
+}
+
+.pitch-content h3 {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.pitch-content h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+.pitch-content p {
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+.pitch-img {
+  width: 564px;
+  height: 680px;
+  object-fit: cover;
+}
+
+/* Pitch card */
+.pitch-set {
+  display: flex;
+  max-width: 720px;
+  padding-top: 2rem;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.pitch-card {
+  display: grid;
+  background: #ceedaa;
+  padding: 1rem 1rem;
+  border-radius: 1rem;
+  gap: 1rem;
+}
+
+.pitch-card img {
+  display: block;
+  padding-left: 6rem;
+}
+.pitch-card h3,
+.pitch-card p {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  h3 {
+    font-size: 1rem;
+    font-weight: 300;
+  }
+}
+
+/* pitch card hover */
+.pitch-card:hover {
+  background: #2f6b30;
+  color: white;
+  cursor: pointer;
+  img {
+    filter: invert(1) brightness(2);
+  }
+}
+
+.pitch-learnbtn {
+  background: none;
+  border: 2px solid #85d12a;
+}
+.pitch-learnbtn:hover {
+  background: #85d12a;
+  color: white;
+}
+
+.pitch-joinbtn {
+  background: #85d12a;
+  color: white;
+}
+
+.pitch-joinbtn:hover {
+  background: none;
+  border: 2px solid #85d12a;
+  color: black;
+}
+
+/* Vegetation section */
+
+.vegetation {
+  background: #f3faea;
+  padding: 5rem 5rem;
+  position: relative;
+  display: grid;
+  gap: 2rem;
+}
+
+.vegetation h1 {
+  font-size: 3rem;
+  font-weight: 500;
+  max-width: 720px;
+}
+
+.green-card {
+  display: flex;
+  gap: 2rem;
+}
+
+.greens {
+  background: #fff;
+  border-radius: 1rem;
+  padding-bottom: 1rem;
+}
+
+.greens:hover {
+  background: #f8fff8;
+}
+
+.green-text h3,
+.green-text p,
+.green-text a {
+  padding: 1rem;
+}
+
+.green-text a:hover {
+  color: #85d12a;
+  cursor: pointer;
+}
+
+/* review page */
+.reviews {
+  background: #86996d;
+  padding: 5rem 3rem;
+  position: relative;
+  display: grid;
+  gap: 2rem;
+}
+.reviews h1,
+.reviews p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.reviews h1 {
+  font-size: 4rem;
+  font-weight: 500;
+}
+.reviews p {
+  font-size: 1.5rem;
+  font-weight: 200;
+}
+
+/* reviews card */
+.card {
+  display: flex;
+  gap: 2rem;
+}
+
+.review-card {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.review-card img {
+  display: block;
+}
+
+.card-text {
+  position: absolute;
+  bottom: 2rem;
+  left: 1rem;
+  right: 1rem;
+  color: white;
+}
+
+.card-text h4 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.card-text p {
+  margin-top: 1rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* practice section */
+.practice {
+  background: #f3faea;
+  padding: 5rem 5rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.practice-text img {
+  padding-left: 10rem;
+  margin-bottom: 1rem;
+}
+
+.practice-text h3 {
+  max-width: 720px;
+  font-size: 2rem;
+}
+.practice-text p {
+  max-width: 720px;
+  font-size: 1rem;
+}
+
+/* discover page */
+.discover {
+  background: #e7f6d4;
+  padding: 5rem 2rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.discover-cont h1 {
+  max-width: 720px;
+  font-size: 2.5rem;
+}
+.discover-cont p {
+  max-width: 720px;
+  font-size: 1rem;
+}
+
+/* blog page */
+#blog {
+  background: #86996d;
+  padding: 5rem 2rem;
+  position: relative;
+  color: white;
+}
+
+.bloghead {
+  display: grid;
+ 
+}
+.bloghead h1 {
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  font-weight: 300;
+}
+.bloghead h2 {
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  font-weight: 500;
+}
+.bloghead p {
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+/* blog card set */
+.blog-set {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+#blog-card {
+  background: #728f4c;
+  border-radius: 1rem;
+  width: fit-content;
+  margin-top: 3rem;
+}
+.comment {
+  padding: 1rem;
+  top: 1rem;
+  gap: 3rem;
+}
+.comment h6 {
+  font-size: 1rem;
+  padding-bottom: 0.5rem;
+}
+.comment h3 {
+  font-size: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+.comment p {
+  margin-bottom: 0.5rem;
+  word-break: none;
+}
+
+#pro {
+  display: flex;
+  gap: 1rem;
+}
+#pro p {
+  font-size: small;
+}
+
+.profile {
+  border-radius: 5.5rem;
+}
+
+/* update section */
+.update .update-img {
+  object-fit: cover;
+  overflow: hidden;
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+}
+
+.update-content {
+  color: white;
+  padding: 4rem;
+  gap: 1rem;
+  z-index: 1;
+}
+
+.update-content h1 {
+  font-size: 4.5rem;
+  font-weight: 600;
+}
+.update-content p {
+  font-size: 1.2rem;
+}
+.update-key {
+  padding-top: 1rem;
+  gap: 1rem;
+}
+
+#email {
+  background: none;
+  width: 30%;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  border: 2px solid white;
+  color: white;
+}
+
+#email::placeholder {
+  color: white;
+}
+#email:focus::placeholder {
+  color: transparent;
+  background: none;
+}
+.btts:hover {
+  background: none;
+  color: white;
+  font-weight: 500;
+  border: 2px solid white;
+}
+
+footer {
+  background: #86996d;
+  padding: 5rem 10rem;
+  position: relative;
+  /* display: flex; */
+  gap: 5rem;
+  color: white;
+}
+
+.footerlogo {
+  width: 20%;
+  height: 20%;
+  max-width: 12rem;
+}
+
+.links {
+  display: flex;
+  gap: 5rem;
+  margin-bottom: 3rem;
+}
+
+.link-tag {
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.link-tag li {
+  list-style: none;
+  line-height: 2rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.link-tag li a:hover {
+  color: black;
+  border-bottom: 2px solid #85d12a;
+}
+
+.terms {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 2px solid #fff;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+  padding: 2rem 2rem 2rem 0;
+}
+
+.socials a {
+  border: none;
+}
+.socials a:hover {
+  color: #85d12a;
+  border: none;
+}
+
+.socialicon {
+  color: black;
+  font-size: 2rem;
+}
+
+.socialicon a {
+  font-size: 2rem;
+  border: none;
+}
+.socialicon a:hover {
+  color: white;
 }

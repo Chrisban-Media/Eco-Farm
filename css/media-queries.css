@@ -24,12 +24,14 @@
 
   .header-menu {
     display: none;
+    font-size: 1rem;
   }
 
   .header-menu.active {
-    background-color: blueviolet;
+    background-color: #528019a8;
     display: grid;
     position: absolute;
+    border-radius: 1rem;
     top: 5rem;
     right: 1rem;
     text-align: right;
@@ -60,5 +62,213 @@
   .hero-cta-buttons {
     margin-top: 2rem;
     gap: 2rem;
+  }
+
+  /* Pitch / the second page */
+  .pitch-content {
+    display: grid;
+    padding: 2rem 2rem;
+  }
+
+  .pitch-content h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .pitch-content h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 2.5rem;
+  }
+
+  .pitch-content p {
+    font-size: 1rem;
+    text-align: justify;
+  }
+
+  .pitch-img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Pitch card */
+  .pitch-set {
+    display: grid;
+    max-width: 720px;
+  }
+  .pitch-card img {
+    display: block;
+    padding-left: 4.5rem;
+  }
+
+  .pitch-card h3,
+  .pitch-card p {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* vegetation page */
+  .vegetation {
+    padding: 2rem 2rem;
+    position: relative;
+    display: grid;
+    gap: 2rem;
+  }
+
+  .vegetation h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    max-width: 720px;
+  }
+
+  .green-card {
+    display: grid;
+    gap: 2rem;
+  }
+
+  /* REVIEWS page */
+  .reviews h1 {
+    display: none;
+  }
+  #prg p {
+    display: none;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: row;
+    width: 300%;
+    height: auto;
+    
+  }
+  .card-text {
+font-size: 5px;
+   
+    text-align: left;
+  }
+
+  /* practice page */
+  .practice {
+    display: grid;
+    padding: 2rem 2rem;
+  }
+  .practice-text {
+    gap: 3rem;
+  }
+  .practice-text h3 {
+    max-width: 720px;
+    font-size: 1.5rem;
+  }
+  .practice-text img {
+    padding-left: 0;
+    margin-bottom: 1rem;
+  }
+
+  /* discover page */
+  .discover {
+    display: block;
+    gap: 1rem;
+  }
+
+  /* blog page */
+ 
+
+  .blog-set {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+  .comment h6 {
+    font-size: 0.8rem;
+    padding-bottom: 0.5rem;
+  }
+  .comment h3 {
+    font-size: 1.5rem;
+    padding-bottom: 0.5rem;
+  }
+  .comment p {
+    margin-bottom: 1rem;
+  }
+
+  /* blog head text */
+.bloghead {
+  display: grid;
+ 
+}
+.bloghead h1 {
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 300;
+}
+.bloghead h2 {
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.bloghead p {
+  display: flex;
+   justify-content: center;
+  align-items:center;
+  font-size: 1rem;
+  font-weight: 300;
+}
+  /* update page */
+  .update .update-img {
+    width: 100;
+    height: 55%;
+  }
+
+  .update-content {
+    display: grid;
+    /* top, right, bottom, left */
+    padding: 4rem 1rem 1rem 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .update-content h1 {
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .update-content p {
+    font-size: 1rem;
+  }
+  .update-key {
+    display: grid;
+  margin-top: -5%;
+  }
+
+  #email {
+    width: 100%;
+  }
+
+  /* footer */
+  footer {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem 1rem;
+    margin-top: -6%;
+  }
+  .footerlogo {
+    width: 70%;
+    height: 30%;
+    max-width: 12rem;
+  }
+
+  .links {
+    display: grid;
+  }
+
+  .terms {
+    display: grid;
+  }
+
+  .socials {
+    display: grid;
   }
 }

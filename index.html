@@ -4,8 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ecofarm</title>
+    <!-- link to favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
 
     <!-- Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
       rel="stylesheet"
@@ -43,7 +55,7 @@
           </nav>
 
           <!-- cta -->
-          <button class="btn-primary">Donate</button>
+          <button class="btn-primary" id="header-btn">Donate</button>
         </div>
       </div>
     </header>
@@ -71,10 +83,307 @@
           <!-- cta buttons -->
           <div class="hero-cta-buttons">
             <button class="btn-primary">Explore</button>
-            <button class="">Join</button>
+            <button class="hero-join">Join</button>
           </div>
         </div>
       </section>
+
+      <!-- pitch -->
+      <section id="pitch">
+        <div class="pitch-content">
+          <!-- text and buttons -->
+          <div>
+            <h3>Farm House</h3>
+            <h1>Where Animal and Crops Thrive Together</h1>
+            <p>
+              Our innovative approach seamlessly integrates animal husbandry
+              with crop cultivation to create a closed-loop farming system. By
+              aligning natural cycles, we enhance soil fertility, reduce waste,
+              and promote long-term sustainability farming that nurtures both
+              the earth and your future.
+            </p>
+            <div class="pitch-set">
+              <div class="pitch-card">
+                <img src="images/farm-tools (1).png" alt="" />
+                <h3>Sustainability</h3>
+                <p>
+                  Discover how our methods promote biodiversity and soil health
+                  for future generations.
+                </p>
+              </div>
+              <div class="pitch-card">
+                <img src="images/farm-tools (2).png" alt="" />
+                <h3>Farm-to-Table</h3>
+                <p>
+                  Enjoy fresh, organic produce and ethically raised livestock
+                  delivered directly to your table.
+                </p>
+              </div>
+            </div>
+            <!-- Pitch buttons -->
+            <div class="hero-cta-buttons">
+              <button class="pitch-learnbtn">Learn</button>
+              <button class="pitch-joinbtn">Join</button>
+            </div>
+          </div>
+
+          <!-- pitch image -->
+          <div class="pitch-img"><img src="images/FarmCock1.png" alt="" /></div>
+        </div>
+      </section>
+
+      <!-- green Vegetations -->
+      <section class="vegetation">
+        <h1>Embrace Sustainable Practices for a Greener Tomorrow</h1>
+        <div class="green-card">
+          <div class="greens">
+            <img src="images/crop-grow.png" alt="" />
+            <div class="green-text">
+              <h3>Fostering Harmony Through Sustainable Farming</h3>
+              <p>
+                Our methods prioritize the health of the planet and its
+                ecosystems.
+              </p>
+              <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+            </div>
+          </div>
+          <div class="greens">
+            <img src="images/vegetables.png" alt="" />
+            <div class="green-text">
+              <h3>Fostering Harmony Through Sustainable Farming</h3>
+              <p>
+                Our methods prioritize the health of the planet and its
+                ecosystems.
+              </p>
+              <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+            </div>
+          </div>
+          <div class="greens">
+            <img src="images/farmers.png" alt="" />
+            <div class="green-text">
+              <h3>Fostering Harmony Through Sustainable Farming</h3>
+              <p>
+                Our methods prioritize the health of the planet and its
+                ecosystems.
+              </p>
+              <a href="#">Learn More <i class="ri-arrow-right-s-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- picture rols -->
+      <section class="reviews">
+        <h1>Real Stories. Real Impact</h1>
+        <div id="prg">
+          <p>
+            Hear from those who’ve grown with us — real stories from our
+            eco-conscious community
+          </p>
+        </div>
+        <marquee behavior="" direction="left">
+          <div class="card">
+            <!-- one card set -->
+            <div class="review-card">
+              <img src="images/farmer01.png" class="profile-image" alt="" />
+              <div class="card-text">
+                <h4>Ngozi Nwankwo</h4>
+                <p>
+                  "Cleaner methods, stronger harvests — EcoFriend helped me grow
+                  in every way."
+                </p>
+              </div>
+            </div>
+            <div class="review-card">
+              <img src="images/farmer2.png" class="profile-image" alt="" />
+              <div class="card-text">
+                <h4>Mfonabasi Etim</h4>
+                <p>
+                  "Switching to eco-friendly practices was easier with
+                  EcoFriend’s guidance and tools."
+                </p>
+              </div>
+            </div>
+            <div class="review-card">
+              <img src="images/farmer3.png" class="profile-image" alt="" />
+              <div class="card-text">
+                <h4>Chinedu Okafor</h4>
+                <p>
+                  "My customers trust my produce more now that I farm the
+                  EcoFriend way."
+                </p>
+              </div>
+            </div>
+          </div></marquee
+        >
+      </section>
+
+      <!-- practice page -->
+      <section class="practice">
+        <div class="practice-text">
+          <img src="images/farming-machine.png" alt="farming-Tractor" />
+          <h3>
+            Cultivating a Sustainable Future through Regenerative Agriculture
+            and Eco-Friendly Practices
+          </h3>
+          <p>
+            Our mission is to harmonize agricultural practices with nature,
+            promoting biodiversity and sustainability. We envision a world where
+            farming nourishes both the land and the community, fostering a
+            healthier planet for future generations.
+          </p>
+        </div>
+        <img src="images/Enhance-community.png" alt="" />
+      </section>
+      <!-- discover page  -->
+      <section class="discover">
+        <div class="discover-cont">
+          <h1>Discover Our Sustainable Practices</h1>
+          <p>Join us in nurturing the earth and our community.</p>
+        </div>
+        <button class="btn-secondary">Learn More</button>
+        <button class="btn-nursary">Sign Up</button>
+      </section>
+
+      <!-- blog page -->
+      <section id="blog">
+        <div class="bloghead">
+          <h1>Blog</h1>
+          <h2>Sustainable Farming Insights</h2>
+          <p>Explore our latest articles on eco-friendly practices.</p>
+        </div>
+        <div class="blog-set">
+          <!-- onen card set -->
+          <div id="blog-card">
+            <img src="images/blog1 (1).png" alt="farmer" />
+            <div class="comment">
+              <h6>Sustainability</h6>
+              <h3>The Future of Organic Farming</h3>
+              <p>
+                Discover how organic farming benefits our planet and health.
+              </p>
+              <div id="pro">
+                <img class="profile" src="images/review1.png" alt="" />
+                <p><b>Kwame Okoro</b> <br />11 Jan 2022 . 5 min read</p>
+              </div>
+            </div>
+          </div>
+          <!-- one card set -->
+          <div id="blog-card">
+            <img src="images/blog1 (2).png" alt="farmer" />
+            <div class="comment">
+              <h6>Sustainability</h6>
+              <h3>The Future of Organic Farming</h3>
+              <p>
+                Discover how organic farming benefits our planet and health.
+              </p>
+              <div id="pro">
+                <img class="profile" src="images/review1.png" alt="" />
+                <p><b>Kwame Okoro</b> <br />11 Jan 2022 . 5 min read</p>
+              </div>
+            </div>
+          </div>
+          <!-- one card set -->
+          <div id="blog-card">
+            <img src="images/blog1 (3).png" alt="farmer" />
+            <div class="comment">
+              <h6>Sustainability</h6>
+              <h3>The Future of Organic Farming</h3>
+              <p>
+                Discover how organic farming benefits our planet and health.
+              </p>
+              <div id="pro">
+                <img class="profile" src="images/review1.png" alt="" />
+                <p><b>Kwame Okoro</b> <br />11 Jan 2022 . 5 min read</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- UPDATE -->
+      <section class="update">
+        <img class="update-img" src="images/greenfield.png" alt="" />
+        <div class="update-content">
+          <h1>Stay Updated with Our News</h1>
+          <p>
+            Join our community for the latest updates on sustainable products
+            and educational resources.
+          </p>
+          <div class="update-key">
+            <input type="email" name="email" id="email" placeholder="Email" />
+            <button class="btts">Join Us</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer section -->
+      <footer>
+        <div class="links">
+          <div class="footerlogo">
+            <img src="images/efarmlogo.png" alt="logos" />
+          </div>
+          <div class="link-tag">
+            <h3>Quick Links</h3>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+          </div>
+          <div class="link-tag">
+            <h3>Stay Connected</h3>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Youtube</a></li>
+            <li><a href="#">Facebook</a></li>
+          </div>
+          <div class="link-tag">
+            <h3>Newsletter</h3>
+            <li><a href="#">Sign Up</a></li>
+            <li><a href="#">Latest News</a></li>
+            <li><a href="#">Sustainability Blog</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Community</a></li>
+          </div>
+          <div class="link-tag">
+            <h3>Subscribe</h3>
+            <li>
+              join our newsletter for updates on our sustainable practices and
+              offering
+            </li>
+            <div class="update-key">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Email"
+                class="email"
+              />
+              <button class="btts">Join Us</button>
+            </div>
+            <li>
+              By subscribing, you agree to our Privacy Policy and consent to
+              receive updates.
+            </li>
+          </div>
+        </div>
+        <!-- the last section in the footer -->
+        <div class="terms">
+          <div class="socials">
+            <p>&copy;2024 EcoFarm. All rights reserved.</p>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookies Setting</a>
+
+            <!-- icon link to social medias -->
+          </div>
+          <div class="socialicon">
+            <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+            <a href="#"><i class="ri-instagram-line"></i></a>
+            <a href="#"><i class="ri-twitter-x-line"></i></a>
+            <a href="#"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+      </footer>
     </main>
 
     <!-- External Script -->
